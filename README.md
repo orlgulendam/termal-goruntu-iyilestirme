@@ -22,6 +22,7 @@ scripts/
   make_synthetic.py       Test için sentetik 16-bit sahneler / sahte FLIR seti
 data/gercek_ornek/        10 adet gerçek 16-bit termal görüntü (Fieldscale deposu, MIT)
 sonuclar_gercek/          Bu 10 görüntü üzerindeki hazır sonuçlar
+sonuclar_tespit/          FLIR ADAS v2 tespit sonuçlarının tamamı (Colab çıktısı: tablo, grafik, 63 örnek tespit görseli)
 sonuclar_tespit_flir/     FLIR ADAS v2 üzerinde YOLO tespit sonuçları (mAP tablosu + grafik)
 sonuclar_tespit_sahte/    Uçtan uca tespit hattının sentetik veriyle deneme sonucu
 agirliklar/               Eğitilmiş YOLO ağırlığı (best.pt) buraya konur
