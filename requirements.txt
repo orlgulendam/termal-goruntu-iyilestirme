@@ -1,0 +1,9 @@
+numpy
+opencv-python
+scikit-image
+pandas
+matplotlib
+tabulate
+tifffile
+ultralytics   # yalnızca tespit (YOLO) adımı için
+gradio        # yalnızca app.py arayüzü için

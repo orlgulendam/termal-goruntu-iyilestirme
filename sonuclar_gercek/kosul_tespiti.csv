@@ -1,0 +1,61 @@
+goruntu,bozulma,seviye,bulunan,aktif,dogru,adimlar,siddet_noise,siddet_stripe,siddet_haze,siddet_lowcontrast,siddet_dark
+0000.tiff,temiz,0.0,normal,normal,True,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0000.tiff,fog,0.5,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.60) > CLAHE(clip=2.0),0.0,0.0,1.0,0.841,0.0
+0000.tiff,smoke,0.6,haze,haze,True,global_germe > CLAHE(clip=2.0),0.0,0.0,1.0,0.073,0.0
+0000.tiff,noise,0.4,stripe,noise+stripe,True,cizgi_giderme > gurultu_azaltma(sigma=12.4),0.78,1.0,0.0,0.0,0.0
+0000.tiff,lowcontrast,0.6,haze,haze+lowcontrast,True,global_germe > CLAHE(clip=1.9),0.0,0.0,0.914,0.463,0.0
+0000.tiff,night,0.6,stripe,noise+stripe+dark,True,cizgi_giderme > gurultu_azaltma(sigma=6.7) > gamma(0.51) > CLAHE(clip=1.5),0.306,1.0,0.0,0.135,0.45
+0010.tiff,temiz,0.0,normal,normal,True,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0010.tiff,fog,0.5,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.60) > CLAHE(clip=2.0),0.0,0.0,1.0,0.888,0.0
+0010.tiff,smoke,0.6,haze,haze,True,global_germe > CLAHE(clip=1.9),0.0,0.0,0.914,0.0,0.0
+0010.tiff,noise,0.4,stripe,noise+stripe,True,cizgi_giderme > gurultu_azaltma(sigma=12.4),0.78,1.0,0.0,0.0,0.0
+0010.tiff,lowcontrast,0.6,haze,haze+lowcontrast,True,global_germe > CLAHE(clip=1.9),0.0,0.0,0.914,0.465,0.0
+0010.tiff,night,0.6,stripe,noise+stripe+dark,True,cizgi_giderme > gurultu_azaltma(sigma=6.7) > gamma(0.52) > CLAHE(clip=1.4),0.306,1.0,0.0,0.135,0.433
+0020.tiff,temiz,0.0,normal,normal,True,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0020.tiff,fog,0.5,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.60) > CLAHE(clip=2.0),0.0,0.0,1.0,0.857,0.0
+0020.tiff,smoke,0.6,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.15) > CLAHE(clip=2.0),0.0,0.0,1.0,0.316,0.0
+0020.tiff,noise,0.4,stripe,noise+stripe,True,cizgi_giderme > gurultu_azaltma(sigma=12.4),0.78,1.0,0.0,0.0,0.0
+0020.tiff,lowcontrast,0.6,haze,haze+lowcontrast,True,global_germe > CLAHE(clip=2.0),0.0,0.0,0.953,0.457,0.0
+0020.tiff,night,0.6,stripe,noise+stripe+dark,True,cizgi_giderme > gurultu_azaltma(sigma=6.7) > gamma(0.52) > CLAHE(clip=1.4),0.306,1.0,0.0,0.135,0.419
+0030.tiff,temiz,0.0,normal,normal,True,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0030.tiff,fog,0.5,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.60) > CLAHE(clip=2.0),0.0,0.0,1.0,0.755,0.0
+0030.tiff,smoke,0.6,haze,haze,True,global_germe > CLAHE(clip=1.5),0.0,0.0,0.541,0.0,0.0
+0030.tiff,noise,0.4,stripe,noise+stripe,True,cizgi_giderme > gurultu_azaltma(sigma=12.4),0.78,1.0,0.0,0.0,0.0
+0030.tiff,lowcontrast,0.6,haze,haze+lowcontrast,True,global_germe > CLAHE(clip=2.0),0.0,0.0,0.992,0.463,0.0
+0030.tiff,night,0.6,stripe,noise+stripe+dark,True,cizgi_giderme > gurultu_azaltma(sigma=6.7) > gamma(0.54) > CLAHE(clip=1.4),0.306,1.0,0.0,0.135,0.368
+0040.tiff,temiz,0.0,normal,normal,True,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0040.tiff,fog,0.5,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.60) > CLAHE(clip=2.0),0.0,0.0,1.0,0.896,0.0
+0040.tiff,smoke,0.6,normal,normal,False,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0040.tiff,noise,0.4,stripe,noise+stripe,True,cizgi_giderme > gurultu_azaltma(sigma=12.4),0.78,1.0,0.0,0.0,0.0
+0040.tiff,lowcontrast,0.6,haze,haze+lowcontrast,True,global_germe > CLAHE(clip=2.0),0.0,0.0,0.953,0.465,0.0
+0040.tiff,night,0.6,stripe,noise+stripe+dark,True,cizgi_giderme > gurultu_azaltma(sigma=6.7) > gamma(0.52) > CLAHE(clip=1.4),0.306,0.984,0.0,0.143,0.431
+0050.tiff,temiz,0.0,normal,normal,True,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0050.tiff,fog,0.5,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.60) > CLAHE(clip=2.0),0.0,0.0,1.0,0.88,0.0
+0050.tiff,smoke,0.6,haze,haze,True,global_germe > CLAHE(clip=1.8),0.0,0.0,0.796,0.0,0.0
+0050.tiff,noise,0.4,stripe,noise+stripe,True,cizgi_giderme > gurultu_azaltma(sigma=12.4),0.78,1.0,0.0,0.0,0.0
+0050.tiff,lowcontrast,0.6,haze,haze+lowcontrast,True,global_germe > CLAHE(clip=1.9),0.0,0.0,0.933,0.457,0.0
+0050.tiff,night,0.6,stripe,noise+stripe+dark,True,cizgi_giderme > gurultu_azaltma(sigma=6.4) > gamma(0.51) > CLAHE(clip=1.4),0.285,0.956,0.0,0.143,0.446
+0060.tiff,temiz,0.0,normal,normal,True,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0060.tiff,fog,0.5,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.60) > CLAHE(clip=2.0),0.0,0.0,1.0,0.92,0.0
+0060.tiff,smoke,0.6,haze,haze,True,global_germe > CLAHE(clip=1.8),0.0,0.0,0.776,0.0,0.0
+0060.tiff,noise,0.4,stripe,noise+stripe,True,cizgi_giderme > gurultu_azaltma(sigma=12.4),0.78,1.0,0.0,0.0,0.0
+0060.tiff,lowcontrast,0.6,haze,haze+lowcontrast,True,global_germe > CLAHE(clip=1.9),0.0,0.0,0.933,0.457,0.0
+0060.tiff,night,0.6,stripe,noise+stripe+dark,True,cizgi_giderme > gurultu_azaltma(sigma=6.7) > gamma(0.53) > CLAHE(clip=1.4),0.306,1.0,0.0,0.143,0.379
+0070.tiff,temiz,0.0,normal,normal,True,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0070.tiff,fog,0.5,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.60) > CLAHE(clip=2.0),0.0,0.0,1.0,0.849,0.0
+0070.tiff,smoke,0.6,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.05) > CLAHE(clip=2.0),0.0,0.0,1.0,0.316,0.0
+0070.tiff,noise,0.4,stripe,noise+stripe,True,cizgi_giderme > gurultu_azaltma(sigma=12.4),0.78,1.0,0.0,0.0,0.0
+0070.tiff,lowcontrast,0.6,haze,haze+lowcontrast,True,global_germe > CLAHE(clip=1.9),0.0,0.0,0.914,0.457,0.0
+0070.tiff,night,0.6,stripe,noise+stripe+dark,True,cizgi_giderme > gurultu_azaltma(sigma=6.4) > gamma(0.53) > CLAHE(clip=1.4),0.285,1.0,0.0,0.143,0.393
+0080.tiff,temiz,0.0,normal,normal,True,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0080.tiff,fog,0.5,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.60) > CLAHE(clip=2.0),0.0,0.0,1.0,0.88,0.0
+0080.tiff,smoke,0.6,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.60) > CLAHE(clip=2.0),0.0,0.0,1.0,0.535,0.0
+0080.tiff,noise,0.4,stripe,noise+stripe,True,cizgi_giderme > gurultu_azaltma(sigma=12.4),0.78,1.0,0.0,0.0,0.0
+0080.tiff,lowcontrast,0.6,haze,haze+lowcontrast,True,global_germe > CLAHE(clip=1.9),0.0,0.0,0.875,0.457,0.0
+0080.tiff,night,0.6,stripe,noise+stripe+dark,True,cizgi_giderme > gurultu_azaltma(sigma=6.4) > gamma(0.52) > CLAHE(clip=1.4),0.285,0.909,0.0,0.151,0.419
+0090.tiff,temiz,0.0,normal,normal,True,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0090.tiff,fog,0.5,haze,haze+lowcontrast,True,global_germe > yerel_sis_giderme(a=0.60) > CLAHE(clip=2.0),0.0,0.0,1.0,0.825,0.0
+0090.tiff,smoke,0.6,normal,normal,False,degisiklik_yok,0.0,0.0,0.0,0.0,0.0
+0090.tiff,noise,0.4,stripe,noise+stripe,True,cizgi_giderme > gurultu_azaltma(sigma=12.4),0.78,1.0,0.0,0.0,0.0
+0090.tiff,lowcontrast,0.6,haze,haze+lowcontrast,True,global_germe > CLAHE(clip=1.9),0.0,0.0,0.914,0.457,0.0
+0090.tiff,night,0.6,stripe,noise+stripe+dark,True,cizgi_giderme > gurultu_azaltma(sigma=6.4) > gamma(0.54) > CLAHE(clip=1.4),0.285,0.959,0.0,0.143,0.354
