@@ -1,3 +1,4 @@
+# Görüntü okuma: 16-bit termal görüntüyü okur, 8-bit'e çevirir
 """16-bit / 8-bit termal görüntü okuma ve 8-bit'e dönüştürme."""
 from pathlib import Path
 
