@@ -1,3 +1,4 @@
+# Koşul analizi: sis, duman, gürültü ve karanlığı otomatik bulur
 """Otonom koşul analizi.
 
 Her görüntüden basit, açıklanabilir öznitelikler çıkarılır ve bunlardan
