@@ -1,3 +1,4 @@
+# Kalite ölçütleri: PSNR, SSIM, entropi, kontrast ve keskinlik hesaplar
 """Görüntü kalitesi ölçütleri.
 
 Referanslı (orijinal temiz görüntü biliniyorsa): PSNR, SSIM
