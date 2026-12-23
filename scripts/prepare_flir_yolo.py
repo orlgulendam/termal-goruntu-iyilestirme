@@ -1,3 +1,4 @@
+# Veri hazırlama: FLIR ADAS etiketlerini YOLO formatına çevirir
 """FLIR ADAS (COCO formatı) termal veri setini YOLO formatına çevirir.
 
 Beklenen düzen (FLIR ADAS v2):
