@@ -1,3 +1,4 @@
+# Deneme arayüzü: görüntü yükle, iyileştir ve tespit sonucunu canlı gör
 """Termal görüntü iyileştirme - deneme arayüzü (Gradio).
 
 Colab'da çalıştırma:
