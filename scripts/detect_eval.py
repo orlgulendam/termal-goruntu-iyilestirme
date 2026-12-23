@@ -1,3 +1,4 @@
+# Hedef tespiti: YOLO eğitimi ve her koşulda mAP ölçümü
 """YOLO ile hedef tespiti: (isteğe bağlı) eğitim + her varyantta değerlendirme.
 
 Kullanım:
