@@ -1,3 +1,4 @@
+# Paket girişi: tüm fonksiyonları tek yerden dışa açar
 """Termal görüntü iyileştirme paketi."""
 from .io_utils import read_thermal, to_8bit, list_images
 from .degrade import degrade, KINDS
