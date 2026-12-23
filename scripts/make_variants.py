@@ -1,3 +1,4 @@
+# Test setleri: her koşul için bozuk ve iyileştirilmiş kopyalar üretir
 """Doğrulama (val) setinin bozulmuş ve iyileştirilmiş kopyalarını üretir.
 
 Her kopya kendi klasöründe, aynı etiketlerle tutulur, böylece aynı YOLO
