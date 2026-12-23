@@ -1,3 +1,4 @@
+# Sentetik veri: veri indirmeden denemek için yapay termal sahneler üretir
 """Gerçek veri indirilmeden önce kodu denemek için sentetik 16-bit termal sahneler üretir.
 
 Kullanım:
