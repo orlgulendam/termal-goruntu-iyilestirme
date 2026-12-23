@@ -1,3 +1,4 @@
+# Bozulma üretici: temiz görüntüye yapay sis, duman, gürültü ve gece ekler
 """Temiz termal görüntülere yapay çevresel bozulma ekler.
 
 Gerçek sisli/dumanlı termal veri az olduğu için, temiz görüntüyü bozup
