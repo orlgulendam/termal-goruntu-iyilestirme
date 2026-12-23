@@ -1,3 +1,4 @@
+# Uyarlamalı iyileştirme: bulunan koşula göre görüntüyü netleştirir
 """Koşula göre kendini ayarlayan (uyarlamalı) termal görüntü iyileştirme.
 
 Akış:  çizgi giderme -> gürültü azaltma -> sis/duman giderme
