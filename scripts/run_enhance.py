@@ -1,3 +1,4 @@
+# İyileştirme deneyi: boz, iyileştir, ölç ve önce/sonra görselleri üret
 """Toplu deney: temiz görüntüleri boz, yöntemlerle iyileştir, ölç, görselleştir.
 
 Kullanım:
