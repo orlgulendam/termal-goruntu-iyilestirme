@@ -1,3 +1,4 @@
+# Gerekli Python kütüphaneleri listesi
 numpy
 opencv-python
 scikit-image
